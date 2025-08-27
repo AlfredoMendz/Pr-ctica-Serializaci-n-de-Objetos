@@ -1,0 +1,14 @@
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\bin\Debug\net8.0\SeralisacionJSON.exe
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\bin\Debug\net8.0\SeralisacionJSON.deps.json
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\bin\Debug\net8.0\SeralisacionJSON.runtimeconfig.json
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\bin\Debug\net8.0\SeralisacionJSON.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\bin\Debug\net8.0\SeralisacionJSON.pdb
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.AssemblyInfoInputs.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.AssemblyInfo.cs
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.csproj.CoreCompileInputs.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\refint\SeralisacionJSON.dll
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.pdb
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\SeralisacionJSON.genruntimeconfig.cache
+C:\Users\alfre\OneDrive\Escritorio\Programacion 3\SeralisacionJSON\SeralisacionJSON\obj\Debug\net8.0\ref\SeralisacionJSON.dll
